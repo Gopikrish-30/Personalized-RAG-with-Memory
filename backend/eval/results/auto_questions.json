@@ -1,0 +1,102 @@
+[
+  {
+    "question": "What is Data Wrangling?",
+    "reference_answer": "Data wrangling is the process of converting raw, messy data into a clean and structured format for analysis.",
+    "topic": "data_wrangling"
+  },
+  {
+    "question": "Why is Data Wrangling important?",
+    "reference_answer": "It improves data quality, reduces errors, and ensures accurate analysis and machine learning results.",
+    "topic": "data_wrangling"
+  },
+  {
+    "question": "List the steps in Data Wrangling.",
+    "reference_answer": "Data collection, cleaning, transformation, enrichment, integration, formatting, and publishing.",
+    "topic": "data_wrangling"
+  },
+  {
+    "question": "Which libraries are used in Python for data wrangling?",
+    "reference_answer": "Pandas and NumPy are mainly used for data wrangling tasks.",
+    "topic": "python_libraries"
+  },
+  {
+    "question": "What is a Jupyter Notebook?",
+    "reference_answer": "It is an interactive environment that combines code, text, and visualizations in a single document.",
+    "topic": "jupyter"
+  },
+  {
+    "question": "What is the role of Jupyter Notebook in data analysis?",
+    "reference_answer": "It enables interactive execution, documentation, and reproducibility of analysis.",
+    "topic": "jupyter"
+  },
+  {
+    "question": "What is Google Colab?",
+    "reference_answer": "Google Colab is a cloud-based platform to run Jupyter Notebooks without installation.",
+    "topic": "colab"
+  },
+  {
+    "question": "What is Matplotlib?",
+    "reference_answer": "Matplotlib is a Python library used to create static charts and plots.",
+    "topic": "visualization"
+  },
+  {
+    "question": "What is Bokeh?",
+    "reference_answer": "Bokeh is a Python library for creating interactive web-based visualizations.",
+    "topic": "visualization"
+  },
+  {
+    "question": "What is Pygal?",
+    "reference_answer": "Pygal is a library that generates SVG-based charts for web applications.",
+    "topic": "visualization"
+  },
+  {
+    "question": "What is data cleanup automation?",
+    "reference_answer": "It is the use of scripts to automatically clean data, reducing manual effort and ensuring consistency.",
+    "topic": "data_cleanup"
+  },
+  {
+    "question": "List steps in automated data cleanup.",
+    "reference_answer": "Load data, handle missing values, standardize formats, remove duplicates, detect outliers, and save output.",
+    "topic": "data_cleanup"
+  },
+  {
+    "question": "What is Web Scraping?",
+    "reference_answer": "Web scraping is the process of extracting data automatically from websites.",
+    "topic": "web_scraping"
+  },
+  {
+    "question": "What is BeautifulSoup?",
+    "reference_answer": "BeautifulSoup is a Python library used to parse HTML and extract data easily.",
+    "topic": "web_scraping"
+  },
+  {
+    "question": "Why does normal scraping fail for JavaScript pages?",
+    "reference_answer": "Because JavaScript dynamically loads content that is not present in the initial HTML.",
+    "topic": "web_scraping"
+  },
+  {
+    "question": "What is Selenium?",
+    "reference_answer": "Selenium is a tool that automates browsers to scrape dynamically loaded web content.",
+    "topic": "web_scraping"
+  },
+  {
+    "question": "What is CSV format?",
+    "reference_answer": "CSV is a simple tabular format where data is stored as comma-separated values.",
+    "topic": "data_formats"
+  },
+  {
+    "question": "What is JSON format?",
+    "reference_answer": "JSON is a lightweight data format that stores data as key-value pairs and supports nested structures.",
+    "topic": "data_formats"
+  },
+  {
+    "question": "What is XML format?",
+    "reference_answer": "XML is a tag-based hierarchical data format used to store and transport data.",
+    "topic": "data_formats"
+  },
+  {
+    "question": "What is MongoDB?",
+    "reference_answer": "MongoDB is a NoSQL database that stores data as JSON-like documents instead of tables.",
+    "topic": "databases"
+  }
+]

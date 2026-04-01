@@ -1,0 +1,12 @@
+index,topic,question,reference_answer,baseline_rouge_l,system_rouge_l,baseline_grounding_coverage,system_grounding_coverage,baseline_latency_ms,system_latency_ms
+"1","Answer key.pdf","According to the provided material, what is explained about:  Data Wrangling Exam — Full Answers (22CSC554) 100 Marks?"," Data Wrangling Exam — Full Answers 
+(22CSC554) 100 Marks 
+ 
+PART A — 5 × 8 = 40 Marks 
+Q1.","9.32","8.22","0.00","35.71","1714","17759"
+"2","Answer key.pdf","According to the provided material, what is explained about: Marks) [CO01][BTL2] What is Data Wrangling??","Marks) [CO01][BTL2] 
+What is Data Wrangling?","3.00","3.74","0.00","44.68","37180","31677"
+"3","Answer key.pdf","According to the provided material, what is explained about: data often contains missing values, duplicate records, inconsistent formats, and?","data often contains missing values, duplicate records, inconsistent formats, and irrelevant information 
+that must be resolved before any meaningful analysis can be done.","8.18","8.13","0.00","54.17","31115","30453"
+"4","Answer key.pdf","According to the provided material, what is explained about: learning models, visualizations, and statistical analysis.?","learning models, visualizations, and statistical analysis.","2.55","2.24","0.00","18.35","32744","36724"
+"5","Answer key.pdf","According to the provided material, what is explained about: takes 2 hours manually can take 30 seconds when automated.?","takes 2 hours manually can take 30 seconds when automated.","7.38","5.80","0.00","48.91","42270","40397"

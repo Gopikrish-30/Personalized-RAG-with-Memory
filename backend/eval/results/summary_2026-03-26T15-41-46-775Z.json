@@ -1,0 +1,12 @@
+{
+  "summary": {
+    "sample_size": 0,
+    "baseline_rouge_l": "0.00",
+    "system_rouge_l": "0.00",
+    "baseline_grounding_coverage": "0.00",
+    "system_grounding_coverage": "0.00",
+    "baseline_latency_ms": "0.00",
+    "system_latency_ms": "0.00"
+  },
+  "perQuestion": []
+}

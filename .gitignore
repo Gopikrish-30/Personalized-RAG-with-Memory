@@ -1,0 +1,24 @@
+# OS/editor artifacts
+.history/
+.vite/
+
+# Dependencies and builds
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+build/
+**/build/
+
+# Environment files
+.env
+.env.*
+**/.env
+**/.env.*
+!**/.env.example
+
+# Logs
+*.log
+
+# Windows reserved accidental file
+nul

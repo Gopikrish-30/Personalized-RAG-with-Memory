@@ -1,0 +1,73 @@
+{
+  "summary": {
+    "sample_size": 5,
+    "baseline_rouge_l": "6.09",
+    "system_rouge_l": "5.63",
+    "baseline_grounding_coverage": "0.00",
+    "system_grounding_coverage": "40.36",
+    "baseline_latency_ms": "29004.60",
+    "system_latency_ms": "31402.00"
+  },
+  "perQuestion": [
+    {
+      "index": 1,
+      "topic": "Answer key.pdf",
+      "question": "According to the provided material, what is explained about:  Data Wrangling Exam — Full Answers (22CSC554) 100 Marks?",
+      "reference_answer": " Data Wrangling Exam — Full Answers \n(22CSC554) 100 Marks \n \nPART A — 5 × 8 = 40 Marks \nQ1.",
+      "baseline_rouge_l": "9.32",
+      "system_rouge_l": "8.22",
+      "baseline_grounding_coverage": "0.00",
+      "system_grounding_coverage": "35.71",
+      "baseline_latency_ms": 1714,
+      "system_latency_ms": 17759
+    },
+    {
+      "index": 2,
+      "topic": "Answer key.pdf",
+      "question": "According to the provided material, what is explained about: Marks) [CO01][BTL2] What is Data Wrangling??",
+      "reference_answer": "Marks) [CO01][BTL2] \nWhat is Data Wrangling?",
+      "baseline_rouge_l": "3.00",
+      "system_rouge_l": "3.74",
+      "baseline_grounding_coverage": "0.00",
+      "system_grounding_coverage": "44.68",
+      "baseline_latency_ms": 37180,
+      "system_latency_ms": 31677
+    },
+    {
+      "index": 3,
+      "topic": "Answer key.pdf",
+      "question": "According to the provided material, what is explained about: data often contains missing values, duplicate records, inconsistent formats, and?",
+      "reference_answer": "data often contains missing values, duplicate records, inconsistent formats, and irrelevant information \nthat must be resolved before any meaningful analysis can be done.",
+      "baseline_rouge_l": "8.18",
+      "system_rouge_l": "8.13",
+      "baseline_grounding_coverage": "0.00",
+      "system_grounding_coverage": "54.17",
+      "baseline_latency_ms": 31115,
+      "system_latency_ms": 30453
+    },
+    {
+      "index": 4,
+      "topic": "Answer key.pdf",
+      "question": "According to the provided material, what is explained about: learning models, visualizations, and statistical analysis.?",
+      "reference_answer": "learning models, visualizations, and statistical analysis.",
+      "baseline_rouge_l": "2.55",
+      "system_rouge_l": "2.24",
+      "baseline_grounding_coverage": "0.00",
+      "system_grounding_coverage": "18.35",
+      "baseline_latency_ms": 32744,
+      "system_latency_ms": 36724
+    },
+    {
+      "index": 5,
+      "topic": "Answer key.pdf",
+      "question": "According to the provided material, what is explained about: takes 2 hours manually can take 30 seconds when automated.?",
+      "reference_answer": "takes 2 hours manually can take 30 seconds when automated.",
+      "baseline_rouge_l": "7.38",
+      "system_rouge_l": "5.80",
+      "baseline_grounding_coverage": "0.00",
+      "system_grounding_coverage": "48.91",
+      "baseline_latency_ms": 42270,
+      "system_latency_ms": 40397
+    }
+  ]
+}

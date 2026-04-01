@@ -1,0 +1,81 @@
+<!doctype html>
+<html>
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Research Evaluation Plots</title>
+	<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+	<style>
+		body { font-family: Segoe UI, Arial, sans-serif; background: #f8fafc; margin: 24px; }
+		.grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
+		.card { background: white; border: 1px solid #e2e8f0; border-radius: 10px; padding: 16px; }
+		h1 { margin: 0 0 16px; }
+		.meta { color: #475569; margin-bottom: 12px; }
+	</style>
+</head>
+<body>
+	<h1>RAG Evaluation Plots</h1>
+	<div class="meta">Metrics: ROUGE-L and Grounding Coverage | Queries: 5</div>
+	<div class="grid">
+		<div class="card">
+			<h3>Plot 1: Average Metric Comparison (Baseline vs RAG)</h3>
+			<canvas id="barChart"></canvas>
+		</div>
+		<div class="card">
+			<h3>Plot 2: Grounding Coverage per Query</h3>
+			<canvas id="lineChart"></canvas>
+		</div>
+	</div>
+	<script>
+		const barCtx = document.getElementById('barChart');
+		new Chart(barCtx, {
+			type: 'bar',
+			data: {
+				labels: ['ROUGE-L', 'Grounding Coverage'],
+				datasets: [
+					{
+						label: 'Baseline',
+						data: [6.09, 0.00],
+						backgroundColor: '#94a3b8'
+					},
+					{
+						label: 'RAG System',
+						data: [5.63, 40.36],
+						backgroundColor: '#2563eb'
+					}
+				]
+			},
+			options: {
+				scales: { y: { beginAtZero: true, max: 100 } }
+			}
+		});
+
+		const lineCtx = document.getElementById('lineChart');
+		new Chart(lineCtx, {
+			type: 'line',
+			data: {
+				labels: ["Q1","Q2","Q3","Q4","Q5"],
+				datasets: [
+					{
+						label: 'Baseline Coverage',
+						data: [0,0,0,0,0],
+						borderColor: '#94a3b8',
+						backgroundColor: 'rgba(148,163,184,0.2)',
+						tension: 0.2
+					},
+					{
+						label: 'RAG Coverage',
+						data: [35.71,44.68,54.17,18.35,48.91],
+						borderColor: '#2563eb',
+						backgroundColor: 'rgba(37,99,235,0.2)',
+						tension: 0.2
+					}
+				]
+			},
+			options: {
+				scales: { y: { beginAtZero: true, max: 100 } }
+			}
+		});
+	</script>
+</body>
+</html>

@@ -1,0 +1,2 @@
+sample_size,baseline_rouge_l,system_rouge_l,baseline_grounding_coverage,system_grounding_coverage,baseline_latency_ms,system_latency_ms
+"5","6.09","5.63","0.00","40.36","29004.60","31402.00"
